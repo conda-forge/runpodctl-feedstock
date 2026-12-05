@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.1.1"
+  version: "3.1.2"
 
 package:
   name: runpodctl
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/runpod/runpodctl/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: c3995541d2ccd0f2d79e5f5a2403fcf6a09b83fed136827bd6dbcaa8583f82fd
+  sha256: 12f25f63f80b6e892a11d3154b7437d78e1bddac626035c1a480951d8d968737
 
 build:
   number: 0
